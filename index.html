@@ -183,7 +183,7 @@
 <section class="section wrap work" id="work" data-hue="3">
   <div class="work__head">
     <h2>Selected work</h2>
-    <p>Four projects covering process automation, market entry, digitalisation and web.</p>
+    <p>Five projects covering process automation, market entry, digitalisation, web and app development.</p>
   </div>
 
   <!-- Project 1 -->
@@ -273,6 +273,28 @@
       <h3>Invictas club website</h3>
       <p>A landing page that introduces a new Canterbury T20 club, explains how to join and gives sponsors a clear reason to get involved.</p>
       <ul class="project__tools"><li>Branding</li><li>Web design</li><li>Vercel</li></ul>
+      <span class="project__link">Read the case study <span class="arr">→</span></span>
+    </div>
+  </a>
+  <!-- Project 4 -->
+  <a class="project tilt-card" href="#case-bible" data-case="case-bible" data-cursor="Read">
+    <div class="project__visual reveal-img" aria-hidden="true">
+      <svg viewBox="0 0 800 550" preserveAspectRatio="xMidYMid slice">
+        <rect width="800" height="550" fill="#141414"/>
+        <rect x="300" y="60" width="200" height="430" rx="28" fill="none" stroke="#F4F4F2" stroke-width="3"/>
+        <g fill="#3A3A3A"><rect x="330" y="110" width="140" height="10" rx="5"/><rect x="330" y="132" width="110" height="10" rx="5"/></g>
+        <g fill="#F4F4F2"><rect x="330" y="230" width="140" height="12" rx="6"/><rect x="330" y="256" width="120" height="12" rx="6"/><rect x="330" y="282" width="90" height="12" rx="6"/></g>
+        <g fill="#3A3A3A"><rect x="330" y="400" width="140" height="10" rx="5"/><rect x="330" y="422" width="100" height="10" rx="5"/></g>
+        <g font-family="sans-serif" font-size="34" font-weight="700" fill="#F4F4F2" text-anchor="middle">
+          <text x="170" y="170">Aa</text><text x="630" y="170">அ</text><text x="150" y="330">అ</text><text x="650" y="330">ಅ</text><text x="200" y="470">അ</text>
+        </g>
+      </svg>
+    </div>
+    <div>
+      <p class="project__meta">Personal project, app design and build</p>
+      <h3>The Bible (South Indian Version)</h3>
+      <p>A scroll-style Bible verse app, like a calmer Instagram feed, in English, Tamil, Telugu, Kannada and Malayalam. Verses are picked by how you feel.</p>
+      <ul class="project__tools"><li>Installable web app</li><li>Supabase</li><li>OneSignal</li><li>Netlify</li></ul>
       <span class="project__link">Read the case study <span class="arr">→</span></span>
     </div>
   </a>
@@ -759,6 +781,93 @@
         <li>The feedback box has improved communication between the committee and players.</li>
       </ul>
       <p class="mt-28"><a class="btn btn--solid" href="https://invictas-website.vercel.app" target="_blank" rel="noopener noreferrer">Visit the live site <span class="arr">↗</span></a></p>
+    </div>
+  </section>
+
+  <a class="case__next" href="#case-bible" data-case="case-bible"><small>Next case study</small><strong>The Bible (South Indian Version) →</strong></a>
+</article>
+
+<!-- =========================================================
+     CASE STUDY 4 — THE BIBLE (SOUTH INDIAN VERSION)
+     ========================================================= -->
+<article class="case" id="case-bible" role="dialog" aria-modal="true" aria-labelledby="t-bible" hidden data-lenis-prevent>
+  <div class="case__bar"><button class="case__close" type="button">← Back to work</button><span>Case study</span></div>
+
+  <header class="wrap case__hero">
+    <p class="kicker">Personal project, live beta</p>
+    <h2 id="t-bible">The Bible (South Indian Version)</h2>
+    <p class="case__intro">A scroll-style Bible verse app that gives South Indian Christians daily verses in their own language, matched to how they feel, with music, moving scenes and one-tap sharing to Instagram stories.</p>
+    <dl class="case__facts">
+      <div><dt>My role</dt><dd>Idea, product planning, design and build, using AI coding tools (Claude)</dd></div>
+      <div><dt>Built with</dt><dd>Installable web app, Supabase, OneSignal, GitHub and Netlify</dd></div>
+      <div><dt>Languages</dt><dd>English, Tamil, Telugu, Kannada and Malayalam</dd></div>
+    </dl>
+  </header>
+
+  <section class="wrap case__block">
+    <h3>The problem</h3>
+    <div>
+      <p>Many people spend hours scrolling social media. Bible verse scroll apps already offer a calmer alternative: the same easy, swipe-through feed, but filled with scripture instead.</p>
+      <p>Almost all of these apps are in English only. For millions of Christians in South India, the Bible they grew up with, read at home and hear in church is in Tamil, Telugu, Kannada or Malayalam. Reading it in English does not feel the same, and there was no modern, shareable verse feed in their own language.</p>
+      <p>I wanted to build one app that gives them that experience in their mother tongue, while keeping the menus in simple English so it works for families and younger users alike.</p>
+    </div>
+  </section>
+
+  <section class="wrap case__block">
+    <h3>How I built it</h3>
+    <ol class="steps">
+      <li>
+        <h4>Planned the product</h4>
+        <p>Defined the core idea: an Instagram-style feed of verses picked by mood, a daily verse, sharing to Instagram stories, and a full Bible with a reading plan. I set one firm rule: every verse is taken word for word from a published Bible text, never typed by hand.</p>
+      </li>
+      <li>
+        <h4>Loaded the full Bible in five languages</h4>
+        <p>Brought in all 66 books, over 31,000 verses per language and around 155,000 verses in total, from the King James Version and the traditional Bible Society texts for Tamil, Telugu, Kannada and Malayalam. Each book is stored as its own file, so the app only loads what the reader opens and keeps it for offline use.</p>
+      </li>
+      <li>
+        <h4>Built the mood-based feed</h4>
+        <p>Users choose from 12 moods, such as anxious, tired, lonely, grateful or starting something new, and the feed serves matching verses. Each verse can be switched between the five languages in one tap.</p>
+      </li>
+      <li>
+        <h4>Made verses shareable</h4>
+        <p>Each verse plays over a moving scene with background music made inside the app. Users can save the verse as an image or a short video and share it straight to Instagram stories or WhatsApp from their phone's share menu.</p>
+      </li>
+      <li>
+        <h4>Added reading, community and reminders</h4>
+        <p>A Genesis to Revelation reading plan with a target number of days, and a private prayer journal. A shared prayer wall and private church spaces run on a Supabase database, with sign-in to save progress across devices, reporting to hide unsuitable posts, and an option to delete your account. Daily verse notifications go out through OneSignal in each user's language.</p>
+        <p class="apps">Supabase · OneSignal</p>
+      </li>
+      <li>
+        <h4>Launched a free beta</h4>
+        <p>Rather than wait for the App Store, I published it as a web app that installs to the home screen and works offline. Every change pushed to GitHub goes live automatically on Netlify, ready for a beta with friends and the local church community.</p>
+        <p class="apps">GitHub · Netlify</p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="wrap case__block">
+    <h3>Where the technical work went further</h3>
+    <div>
+      <ul>
+        <li><b>Five full Bibles, not a sample.</b> Around 155,000 verses checked against published texts, split by book so the app stays fast on a phone.</li>
+        <li><b>Works offline.</b> Once a book has been opened it is saved on the phone, so people can keep reading with no signal.</li>
+        <li><b>Video made on the phone.</b> The verse, moving scene and music are recorded into a short video inside the app, with no server or editing tool needed.</li>
+        <li><b>Music built in.</b> Original background music is created inside the app, so there are no licensing issues.</li>
+        <li><b>Safe community features.</b> Database rules make sure each person can only see and change their own saved progress, and church spaces can only be changed by the person who created them.</li>
+        <li><b>Daily verses in five languages.</b> A library of over 1,000 daily verse entries feeds the notifications in each user's chosen language.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="wrap case__block">
+    <h3>Results</h3>
+    <div>
+      <ul>
+        <li>Live and free to use as an installable app, with no app store needed.</li>
+        <li>One of very few verse scroll apps offering the full Bible in four South Indian languages alongside English.</li>
+        <li>Next steps: gather feedback from the beta, then release on the App Store and Google Play.</li>
+      </ul>
+      <p class="mt-28"><a class="btn btn--solid" href="https://southindianbible.netlify.app" target="_blank" rel="noopener noreferrer">Try the live app <span class="arr">↗</span></a></p>
     </div>
   </section>
 
